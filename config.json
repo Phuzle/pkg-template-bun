@@ -1,0 +1,39 @@
+{
+	"name": "@phuzle/my-package",
+	"version": "0.0.0",
+	"description": "A Bun-powered npm package.",
+	"license": "MIT",
+	"author": "",
+	"homepage": "",
+	"repository": "",
+	"keywords": [],
+	"registry": "https://npm.registry.hpanel.phuzle.com/",
+	"entrypoints": [
+		{
+			"name": ".",
+			"input": "./src/index.ts"
+		}
+	],
+	"build": {
+		"outdir": "./dist",
+		"formats": [
+			"esm",
+			"cjs"
+		],
+		"sourcemap": false,
+		"minify": true,
+		"external": []
+	},
+	"files": [
+		"esm",
+		"cjs",
+		"types"
+	],
+	"packageManager": "bun@1.3.9",
+	"type": "module",
+	"sideEffects": false,
+	"engines": {
+		"node": ">=20"
+	},
+	"publishConfig": {}
+}
